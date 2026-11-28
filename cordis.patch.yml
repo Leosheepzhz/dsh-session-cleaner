@@ -1,0 +1,7 @@
+# dsh-session-cleaner bundle patch：把插件挂进 DSH 配置树。
+#  - name 解析包入口 src/host.js（宿主半侧：slash 命令 + HTTP 清理与幽灵修复路由）
+#  - package.json 声明了 dsh.client（对象格式），DSH 模块系统扫描为浏览器插件，
+#    提供 /plugins/dsh-session-cleaner/client.js 给页面（经典脚本，IIFE 包裹）
+- insert:
+    - id: dsh-session-cleaner
+      name: 'dsh-session-cleaner'
